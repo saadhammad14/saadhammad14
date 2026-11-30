@@ -33,18 +33,36 @@ I'm an **AI engineer and researcher** working at the intersection of **geospatia
 
 ###  Research
 
-- 🛰️ **PKLandSeg** Annotation-Guided Hybrid CNN-Vision Transformer for Landslide Segmentation *(IEEE GRSL)*
-  
-     **Research paper link:**  https://ieeexplore.ieee.org/abstract/document/11430533
-
-- 🛢️ **PKLandSeg** A Landslide Segmentation Dataset for Pakistan's Northern Mountains
-
-     **Dataset link:** https://zenodo.org/records/21065148
-
-- 🛰️ Multi-Resolution Cross-Dataset Landslide Segmentation Leveraging Mosaic Augmentation
-  
-     **Best Student Paper Award, IEEE APGARSS 2026**
-
+<table>
+  <tr>
+    <td width="120" align="center" valign="middle">
+      <img src="apgarss-logo.png" alt="IEEE APGARSS" width="90">
+    </td>
+    <td valign="middle">
+      🏆 <b>Best Student Paper Award, IEEE APGARSS 2026</b><br>
+      <i>Multi-Resolution Cross-Dataset Landslide Segmentation Leveraging Mosaic Augmentation</i><br>
+      <sub>2026 IEEE Asia-Pacific Geoscience and Remote Sensing Symposium</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle">
+      <img src="ieee-xplore-logo.png" alt="IEEE Xplore" width="100">
+    </td>
+    <td valign="middle">
+      🛰️ <b>PKLandSeg: Annotation-Guided Hybrid CNN–Vision Transformer for Landslide Segmentation</b> <i>(IEEE GRSL)</i><br>
+      <a href="https://ieeexplore.ieee.org/abstract/document/11430533">📄 Read on IEEE Xplore →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" align="center" valign="middle">
+      <img src="zenodo-logo.png" alt="Zenodo" width="100">
+    </td>
+    <td valign="middle">
+      🛢️ <b>PKLandSeg: A Landslide Segmentation Dataset for Pakistan's Northern Mountains</b><br>
+      <a href="https://zenodo.org/records/21065148">📦 View dataset on Zenodo →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
