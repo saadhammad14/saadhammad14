@@ -41,6 +41,10 @@ I'm an **AI engineer and researcher** working at the intersection of **geospatia
 
      **Dataset link:** https://zenodo.org/records/21065148
 
+- 🛰️ Multi-Resolution Cross-Dataset Landslide Segmentation Leveraging Mosaic Augmentation
+  
+     **Best Student Paper Award, IEEE APGARSS 2026**
+
 
 ---
 
