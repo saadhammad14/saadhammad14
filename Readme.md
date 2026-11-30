@@ -79,7 +79,7 @@
     </td>
     <td valign="middle">
       🛰️ <b>PKLandSeg: Annotation-Guided Hybrid CNN–Vision Transformer for Landslide Segmentation</b> <i>(IEEE GRSL)</i><br>
-      <a href="https://ieeexplore.ieee.org/abstract/document/11430533">📄 Read on IEEE Xplore →</a>
+      <a href="https://ieeexplore.ieee.org/abstract/document/11430533"> Read on IEEE Xplore →</a>
     </td>
   </tr>
   <tr>
@@ -88,7 +88,7 @@
     </td>
     <td valign="middle">
       🛢️ <b>PKLandSeg: A Landslide Segmentation Dataset for Pakistan's Northern Mountains</b><br>
-      <a href="https://zenodo.org/records/21065148">📦 View dataset on Zenodo →</a>
+      <a href="https://zenodo.org/records/21065148"> View dataset on Zenodo →</a>
     </td>
   </tr>
 </table>
