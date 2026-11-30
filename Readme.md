@@ -28,11 +28,22 @@
       segmentation on satellite imagery to production RAG systems, I turn hard
       spatial and language problems into working, deployed software.
       <br><br>
-      🎓 <b>MS Computer Science — Gold Medalist</b><br>
-      <sub>Information Technology University (ITU), Lahore, Pakistan</sub>
-      <br><br>
-      🎓 <b>B.Sc. Electronic Engineering</b><br>
-      <sub>Ghulam Ishaq Khan Institute (GIKI), Topi, Pakistan</sub>
+      <table>
+        <tr>
+          <td width="60" align="center" valign="middle"><img src="itu-logo.png" alt="ITU" width="54"></td>
+          <td valign="middle">
+            🎓 <b>MS Computer Science — Gold Medalist</b><br>
+            <sub>Information Technology University (ITU), Lahore, Pakistan</sub>
+          </td>
+        </tr>
+        <tr>
+          <td width="60" align="center" valign="middle"><img src="giki-logo.png" alt="GIKI" width="50"></td>
+          <td valign="middle">
+            🎓 <b>B.Sc. Electronic Engineering</b><br>
+            <sub>Ghulam Ishaq Khan Institute (GIKI), Topi, Pakistan</sub>
+          </td>
+        </tr>
+      </table>
     </td>
     <td valign="top" width="38%">
       <b>⚡ Quick facts</b>
