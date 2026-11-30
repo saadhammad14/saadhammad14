@@ -20,14 +20,32 @@
 
 ###  About Me
 
-I'm an **AI engineer and researcher** working at the intersection of **geospatial deep learning, generative AI, and MLOps**. From landslide segmentation on satellite imagery to production RAG systems, I turn hard spatial and language problems into working, deployed software.
-
-- 🎓 **MS Computer Science  [Gold Medalist]**, Information Technology University (ITU), Lahore, Punjab, Pakistan
-- 🎓 **B.Sc. Electronic Engineering** , Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI), Topi, Khyber Pakhtunkhwa, Pakistan
-- 🛰️ Specialized in **remote sensing, computer vision, and spatial data science**
-- 📄 Research published in **IEEE GRSL** 
-- 💼 5+ years across research labs, startups, and consulting
-- 📍 Based in **Lahore, Pakistan** 
+<table>
+  <tr>
+    <td valign="top" width="62%">
+      I'm an <b>AI engineer and researcher</b> working at the intersection of
+      <b>geospatial deep learning, generative AI, and MLOps</b>. From landslide
+      segmentation on satellite imagery to production RAG systems, I turn hard
+      spatial and language problems into working, deployed software.
+      <br><br>
+      🎓 <b>MS Computer Science — Gold Medalist</b><br>
+      <sub>Information Technology University (ITU), Lahore, Pakistan</sub>
+      <br><br>
+      🎓 <b>B.Sc. Electronic Engineering</b><br>
+      <sub>Ghulam Ishaq Khan Institute (GIKI), Topi, Pakistan</sub>
+    </td>
+    <td valign="top" width="38%">
+      <b>⚡ Quick facts</b>
+      <ul>
+        <li>🛰️ Remote sensing, computer vision & spatial data science</li>
+        <li>📄 Published in <b>IEEE GRSL</b></li>
+        <li>🏆 Best Student Paper Award — <b>APGARSS 2026</b></li>
+        <li>💼 5+ years: research labs, startups & consulting</li>
+        <li>📍 Based in <b>Lahore, Pakistan</b></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
