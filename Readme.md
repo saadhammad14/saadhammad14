@@ -68,7 +68,7 @@
       <img src="apgarss-logo.png" alt="IEEE APGARSS" width="90">
     </td>
     <td valign="middle">
-      🏆 <b>Best Student Paper Award, IEEE APGARSS 2026</b><br>
+      🏆 <b>Best Student Paper Award, IEEE APGARSS 2026</b><br> 🏆
       <i>Multi-Resolution Cross-Dataset Landslide Segmentation Leveraging Mosaic Augmentation</i><br>
       <sub>2026 IEEE Asia-Pacific Geoscience and Remote Sensing Symposium</sub>
     </td>
