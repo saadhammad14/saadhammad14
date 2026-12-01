@@ -32,7 +32,7 @@
         <tr>
           <td width="60" align="center" valign="middle"><img src="itu-logo.png" alt="ITU" width="54"></td>
           <td valign="middle">
-            🎓 <b>MS Computer Science — Gold Medalist</b><br>
+            🎓 <b>MS Computer Science — Gold Medalist 🥇 </b><br>
             <sub>Information Technology University (ITU), Lahore, Pakistan</sub>
           </td>
         </tr>
