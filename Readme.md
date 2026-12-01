@@ -93,6 +93,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="apgarss-award-photo.jpg" alt="Receiving the Best Student Paper Award at IEEE APGARSS 2026" width="55%">
+  <br>
+  <sub>🏆 Receiving the <b>Best Student Paper Award</b> at IEEE APGARSS 2026</sub>
+</p>
+
 ---
 
 ###  Tech Stack
