@@ -22,7 +22,7 @@
 
 <table>
   <tr>
-    <td valign="top" width="62%">
+    <td valign="top" width="60%">
       I'm an <b>AI engineer and researcher</b> working at the intersection of
       <b>geospatial deep learning, generative AI, and MLOps</b>. From landslide
       segmentation on satellite imagery to production RAG systems, I turn hard
@@ -32,7 +32,7 @@
         <tr>
           <td width="60" align="center" valign="middle"><img src="itu-logo.png" alt="ITU" width="54"></td>
           <td valign="middle">
-            🎓 <b>MS Computer Science — Gold Medalist 🥇 </b><br>
+            🎓 <b>MS Computer Science — Gold Medalist 🥇</b><br>
             <sub>Information Technology University (ITU), Lahore, Pakistan</sub>
           </td>
         </tr>
@@ -45,15 +45,14 @@
         </tr>
       </table>
     </td>
-    <td valign="top" width="38%">
-      <b>⚡ Quick facts</b>
-      <ul>
-        <li>🛰️ Remote sensing, computer vision & spatial data science</li>
-        <li>📄 Published in <b>IEEE GRSL</b></li>
-        <li>🏆 Best Student Paper Award — <b>APGARSS 2026</b></li>
-        <li>💼 5+ years: research labs, startups & consulting</li>
-        <li>📍 Based in <b>Lahore, Pakistan</b></li>
-      </ul>
+    <td valign="top" width="40%">
+      <div align="center"><b>⚡ Quick Facts</b></div>
+      <br>
+      🛰️ &nbsp; Remote sensing · CV · spatial data science <br><br>
+      🏆 &nbsp; <b>Best Student Paper Award</b> — APGARSS 2026 <br><br>
+      📄 &nbsp; Published in <b>IEEE GRSL</b> <br><br>
+      💼 &nbsp; 5+ years — research labs, startups & consulting <br><br>
+      📍 &nbsp; Based in <b>Lahore, Pakistan</b>
     </td>
   </tr>
 </table>
@@ -62,13 +61,18 @@
 
 ###  Research
 
+> [!IMPORTANT]
+> ### 🏆 Best Student Paper Award — IEEE APGARSS 2026
+> **Multi-Resolution Cross-Dataset Landslide Segmentation Leveraging Mosaic Augmentation**
+> <br>Awarded at the 2026 IEEE Asia-Pacific Geoscience and Remote Sensing Symposium.
+
 <table>
   <tr>
     <td width="120" align="center" valign="middle">
       <img src="apgarss-logo.png" alt="IEEE APGARSS" width="90">
     </td>
     <td valign="middle">
-      🏆 <b>Best Student Paper Award, IEEE APGARSS 2026 🏆 </b><br> 
+      🏆 <b>Best Student Paper Award, IEEE APGARSS 2026</b> 🏆<br>
       <i>Multi-Resolution Cross-Dataset Landslide Segmentation Leveraging Mosaic Augmentation</i><br>
       <sub>2026 IEEE Asia-Pacific Geoscience and Remote Sensing Symposium</sub>
     </td>
